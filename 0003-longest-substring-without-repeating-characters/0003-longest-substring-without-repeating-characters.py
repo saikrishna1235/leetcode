@@ -1,17 +1,15 @@
-class Solution(object):
+class Solution:
     def lengthOfLongestSubstring(self, s):
-        """
-        :type s: str
-        :rtype: int
-        """
-        seen = set()
-        left = 0
-        max_length = 0
+        con = set()
+        l = 0
+        ans = 0
 
-        for right in range(len(s)):
-            while s[right] in seen:
-                seen.remove(s[left])
-                left+=1
-            seen.add(s[right])
-            max_length = max(max_length,right-left+1)
-        return max_length
+        for r in range(len(s)):
+            while s[r] in con:
+                con.remove(s[l])
+                l += 1
+
+            con.add(s[r])
+            ans = max(ans, len(con))
+
+        return ans
