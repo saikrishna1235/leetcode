@@ -4,12 +4,11 @@ class Solution:
         for ch in s:
             if ch in freq:
                 freq[ch] += 1
-            else:
+            else:   
+
                 freq[ch] = 1
-        sorted_chars = sorted(freq, key=lambda ch: freq[ch], reverse=True)
-        result = ""
-
-        for ch in sorted_chars:
-            result += ch * freq[ch]
-
-        return result
+        a=sorted(freq,key=freq.get,reverse=True)
+        ans=""
+        for i in a:
+            ans+=i*freq[i]
+        return ans
