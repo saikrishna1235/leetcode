@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1352-product-of-the-last-k-numbers](https://github.com/saikrishna1235/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [1480-running-sum-of-1d-array](https://github.com/saikrishna1235/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/saikrishna1235/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
+| [2073-time-needed-to-buy-tickets](https://github.com/saikrishna1235/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saikrishna1235/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Two Pointers
 |  |
@@ -273,6 +274,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/saikrishna1235/leetcode/tree/master/0054-spiral-matrix) |
 | [0682-baseball-game](https://github.com/saikrishna1235/leetcode/tree/master/0682-baseball-game) |
 | [0844-backspace-string-compare](https://github.com/saikrishna1235/leetcode/tree/master/0844-backspace-string-compare) |
+| [2073-time-needed-to-buy-tickets](https://github.com/saikrishna1235/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -309,6 +311,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/saikrishna1235/leetcode/tree/master/0387-first-unique-character-in-a-string) |
 | [0622-design-circular-queue](https://github.com/saikrishna1235/leetcode/tree/master/0622-design-circular-queue) |
 | [0641-design-circular-deque](https://github.com/saikrishna1235/leetcode/tree/master/0641-design-circular-deque) |
+| [2073-time-needed-to-buy-tickets](https://github.com/saikrishna1235/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 ## Monotonic Stack
 |  |
 | ------- |
