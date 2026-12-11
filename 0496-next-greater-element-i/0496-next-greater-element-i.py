@@ -9,9 +9,13 @@ class Solution(object):
         next_greater = {}
         for num in nums2:
             while stack and stack[-1] < num:
-                next_greater[stack.pop()] = num
+                val = stack.pop()
+                next_greater[val] = num
             stack.append(num)
         result = []
         for num in nums1:
-            result.append(next_greater.get(num, -1))
+            if num in next_greater:
+                result.append(next_greater[num])
+            else:
+                result.append(-1)
         return result
