@@ -14,6 +14,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/saikrishna1235/leetcode/tree/master/0054-spiral-matrix) |
 | [0056-merge-intervals](https://github.com/saikrishna1235/leetcode/tree/master/0056-merge-intervals) |
 | [0075-sort-colors](https://github.com/saikrishna1235/leetcode/tree/master/0075-sort-colors) |
+| [0078-subsets](https://github.com/saikrishna1235/leetcode/tree/master/0078-subsets) |
 | [0088-merge-sorted-array](https://github.com/saikrishna1235/leetcode/tree/master/0088-merge-sorted-array) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/saikrishna1235/leetcode/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/saikrishna1235/leetcode/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
@@ -351,6 +352,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0078-subsets](https://github.com/saikrishna1235/leetcode/tree/master/0078-subsets) |
 | [0136-single-number](https://github.com/saikrishna1235/leetcode/tree/master/0136-single-number) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/saikrishna1235/leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Divide and Conquer
@@ -516,6 +518,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/saikrishna1235/leetcode/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0022-generate-parentheses](https://github.com/saikrishna1235/leetcode/tree/master/0022-generate-parentheses) |
+| [0078-subsets](https://github.com/saikrishna1235/leetcode/tree/master/0078-subsets) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/saikrishna1235/leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Union-Find
 |  |
