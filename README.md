@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1636-sort-array-by-increasing-frequency](https://github.com/saikrishna1235/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/saikrishna1235/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [2073-time-needed-to-buy-tickets](https://github.com/saikrishna1235/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2923-find-champion-i](https://github.com/saikrishna1235/leetcode/tree/master/2923-find-champion-i) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saikrishna1235/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
 ## Two Pointers
 |  |
@@ -401,6 +402,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0054-spiral-matrix](https://github.com/saikrishna1235/leetcode/tree/master/0054-spiral-matrix) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/saikrishna1235/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
+| [2923-find-champion-i](https://github.com/saikrishna1235/leetcode/tree/master/2923-find-champion-i) |
 ## Heap (Priority Queue)
 |  |
 | ------- |
