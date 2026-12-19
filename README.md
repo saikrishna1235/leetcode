@@ -48,6 +48,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0904-fruit-into-baskets](https://github.com/saikrishna1235/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/saikrishna1235/leetcode/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saikrishna1235/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
+| [0994-rotting-oranges](https://github.com/saikrishna1235/leetcode/tree/master/0994-rotting-oranges) |
 | [0997-find-the-town-judge](https://github.com/saikrishna1235/leetcode/tree/master/0997-find-the-town-judge) |
 | [1004-max-consecutive-ones-iii](https://github.com/saikrishna1235/leetcode/tree/master/1004-max-consecutive-ones-iii) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/saikrishna1235/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
@@ -405,6 +406,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0054-spiral-matrix](https://github.com/saikrishna1235/leetcode/tree/master/0054-spiral-matrix) |
 | [0200-number-of-islands](https://github.com/saikrishna1235/leetcode/tree/master/0200-number-of-islands) |
 | [0463-island-perimeter](https://github.com/saikrishna1235/leetcode/tree/master/0463-island-perimeter) |
+| [0994-rotting-oranges](https://github.com/saikrishna1235/leetcode/tree/master/0994-rotting-oranges) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/saikrishna1235/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
 | [2923-find-champion-i](https://github.com/saikrishna1235/leetcode/tree/master/2923-find-champion-i) |
 ## Heap (Priority Queue)
@@ -527,6 +529,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0617-merge-two-binary-trees](https://github.com/saikrishna1235/leetcode/tree/master/0617-merge-two-binary-trees) |
 | [0841-keys-and-rooms](https://github.com/saikrishna1235/leetcode/tree/master/0841-keys-and-rooms) |
 | [0965-univalued-binary-tree](https://github.com/saikrishna1235/leetcode/tree/master/0965-univalued-binary-tree) |
+| [0994-rotting-oranges](https://github.com/saikrishna1235/leetcode/tree/master/0994-rotting-oranges) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saikrishna1235/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
 ## Binary Search Tree
 |  |
