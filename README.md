@@ -61,6 +61,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/saikrishna1235/leetcode/tree/master/1480-running-sum-of-1d-array) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/saikrishna1235/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/saikrishna1235/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
+| [1816-truncate-sentence](https://github.com/saikrishna1235/leetcode/tree/master/1816-truncate-sentence) |
 | [2073-time-needed-to-buy-tickets](https://github.com/saikrishna1235/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
 | [2678-number-of-senior-citizens](https://github.com/saikrishna1235/leetcode/tree/master/2678-number-of-senior-citizens) |
 | [2923-find-champion-i](https://github.com/saikrishna1235/leetcode/tree/master/2923-find-champion-i) |
@@ -233,6 +234,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/saikrishna1235/leetcode/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [1108-defanging-an-ip-address](https://github.com/saikrishna1235/leetcode/tree/master/1108-defanging-an-ip-address) |
 | [1436-destination-city](https://github.com/saikrishna1235/leetcode/tree/master/1436-destination-city) |
+| [1816-truncate-sentence](https://github.com/saikrishna1235/leetcode/tree/master/1816-truncate-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/saikrishna1235/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/saikrishna1235/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/saikrishna1235/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
