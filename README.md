@@ -46,6 +46,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0682-baseball-game](https://github.com/saikrishna1235/leetcode/tree/master/0682-baseball-game) |
 | [0695-max-area-of-island](https://github.com/saikrishna1235/leetcode/tree/master/0695-max-area-of-island) |
 | [0746-min-cost-climbing-stairs](https://github.com/saikrishna1235/leetcode/tree/master/0746-min-cost-climbing-stairs) |
+| [0881-boats-to-save-people](https://github.com/saikrishna1235/leetcode/tree/master/0881-boats-to-save-people) |
 | [0904-fruit-into-baskets](https://github.com/saikrishna1235/leetcode/tree/master/0904-fruit-into-baskets) |
 | [0912-sort-an-array](https://github.com/saikrishna1235/leetcode/tree/master/0912-sort-an-array) |
 | [0918-maximum-sum-circular-subarray](https://github.com/saikrishna1235/leetcode/tree/master/0918-maximum-sum-circular-subarray) |
@@ -98,6 +99,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0680-valid-palindrome-ii](https://github.com/saikrishna1235/leetcode/tree/master/0680-valid-palindrome-ii) |
 | [0844-backspace-string-compare](https://github.com/saikrishna1235/leetcode/tree/master/0844-backspace-string-compare) |
 | [0876-middle-of-the-linked-list](https://github.com/saikrishna1235/leetcode/tree/master/0876-middle-of-the-linked-list) |
+| [0881-boats-to-save-people](https://github.com/saikrishna1235/leetcode/tree/master/0881-boats-to-save-people) |
 | [2095-delete-the-middle-node-of-a-linked-list](https://github.com/saikrishna1235/leetcode/tree/master/2095-delete-the-middle-node-of-a-linked-list) |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/saikrishna1235/leetcode/tree/master/2130-maximum-twin-sum-of-a-linked-list) |
 ## Sorting
@@ -114,6 +116,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0347-top-k-frequent-elements](https://github.com/saikrishna1235/leetcode/tree/master/0347-top-k-frequent-elements) |
 | [0349-intersection-of-two-arrays](https://github.com/saikrishna1235/leetcode/tree/master/0349-intersection-of-two-arrays) |
 | [0451-sort-characters-by-frequency](https://github.com/saikrishna1235/leetcode/tree/master/0451-sort-characters-by-frequency) |
+| [0881-boats-to-save-people](https://github.com/saikrishna1235/leetcode/tree/master/0881-boats-to-save-people) |
 | [0912-sort-an-array](https://github.com/saikrishna1235/leetcode/tree/master/0912-sort-an-array) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/saikrishna1235/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 | [1337-the-k-weakest-rows-in-a-matrix](https://github.com/saikrishna1235/leetcode/tree/master/1337-the-k-weakest-rows-in-a-matrix) |
@@ -273,6 +276,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0011-container-with-most-water](https://github.com/saikrishna1235/leetcode/tree/master/0011-container-with-most-water) |
 | [0402-remove-k-digits](https://github.com/saikrishna1235/leetcode/tree/master/0402-remove-k-digits) |
 | [0680-valid-palindrome-ii](https://github.com/saikrishna1235/leetcode/tree/master/0680-valid-palindrome-ii) |
+| [0881-boats-to-save-people](https://github.com/saikrishna1235/leetcode/tree/master/0881-boats-to-save-people) |
 | [1005-maximize-sum-of-array-after-k-negations](https://github.com/saikrishna1235/leetcode/tree/master/1005-maximize-sum-of-array-after-k-negations) |
 ## Recursion
 |  |
@@ -703,4 +707,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0187-repeated-dna-sequences](https://github.com/saikrishna1235/leetcode/tree/master/0187-repeated-dna-sequences) |
+## Timsort
+|  |
+| ------- |
+| [0881-boats-to-save-people](https://github.com/saikrishna1235/leetcode/tree/master/0881-boats-to-save-people) |
 <!---LeetCode Topics End-->
