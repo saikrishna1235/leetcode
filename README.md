@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/saikrishna1235/leetcode/tree/master/1749-maximum-absolute-sum-of-any-subarray) |
 | [1816-truncate-sentence](https://github.com/saikrishna1235/leetcode/tree/master/1816-truncate-sentence) |
 | [2073-time-needed-to-buy-tickets](https://github.com/saikrishna1235/leetcode/tree/master/2073-time-needed-to-buy-tickets) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/saikrishna1235/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/saikrishna1235/leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2678-number-of-senior-citizens](https://github.com/saikrishna1235/leetcode/tree/master/2678-number-of-senior-citizens) |
 | [2923-find-champion-i](https://github.com/saikrishna1235/leetcode/tree/master/2923-find-champion-i) |
@@ -147,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/saikrishna1235/leetcode/tree/master/1436-destination-city) |
 | [1636-sort-array-by-increasing-frequency](https://github.com/saikrishna1235/leetcode/tree/master/1636-sort-array-by-increasing-frequency) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/saikrishna1235/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/saikrishna1235/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Quicksort
 |  |
 | ------- |
@@ -239,6 +241,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1436-destination-city](https://github.com/saikrishna1235/leetcode/tree/master/1436-destination-city) |
 | [1816-truncate-sentence](https://github.com/saikrishna1235/leetcode/tree/master/1816-truncate-sentence) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/saikrishna1235/leetcode/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/saikrishna1235/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/saikrishna1235/leetcode/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2185-counting-words-with-a-given-prefix](https://github.com/saikrishna1235/leetcode/tree/master/2185-counting-words-with-a-given-prefix) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/saikrishna1235/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
@@ -618,6 +621,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/saikrishna1235/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
 | [1791-find-center-of-star-graph](https://github.com/saikrishna1235/leetcode/tree/master/1791-find-center-of-star-graph) |
 | [1971-find-if-path-exists-in-graph](https://github.com/saikrishna1235/leetcode/tree/master/1971-find-if-path-exists-in-graph) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/saikrishna1235/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Combinatorics
 |  |
 | ------- |
@@ -661,6 +665,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0207-course-schedule](https://github.com/saikrishna1235/leetcode/tree/master/0207-course-schedule) |
 | [1557-minimum-number-of-vertices-to-reach-all-nodes](https://github.com/saikrishna1235/leetcode/tree/master/1557-minimum-number-of-vertices-to-reach-all-nodes) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/saikrishna1235/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Graph Coloring
 |  |
 | ------- |
@@ -675,6 +680,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0207-course-schedule](https://github.com/saikrishna1235/leetcode/tree/master/0207-course-schedule) |
 | [0210-course-schedule-ii](https://github.com/saikrishna1235/leetcode/tree/master/0210-course-schedule-ii) |
 | [0802-find-eventual-safe-states](https://github.com/saikrishna1235/leetcode/tree/master/0802-find-eventual-safe-states) |
+| [2115-find-all-possible-recipes-from-given-supplies](https://github.com/saikrishna1235/leetcode/tree/master/2115-find-all-possible-recipes-from-given-supplies) |
 ## Kosaraju's Algorithm
 |  |
 | ------- |
