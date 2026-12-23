@@ -342,6 +342,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/saikrishna1235/leetcode/tree/master/0189-rotate-array) |
 | [0224-basic-calculator](https://github.com/saikrishna1235/leetcode/tree/master/0224-basic-calculator) |
 | [0509-fibonacci-number](https://github.com/saikrishna1235/leetcode/tree/master/0509-fibonacci-number) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/saikrishna1235/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [1352-product-of-the-last-k-numbers](https://github.com/saikrishna1235/leetcode/tree/master/1352-product-of-the-last-k-numbers) |
 | [2269-find-the-k-beauty-of-a-number](https://github.com/saikrishna1235/leetcode/tree/master/2269-find-the-k-beauty-of-a-number) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/saikrishna1235/leetcode/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -395,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/saikrishna1235/leetcode/tree/master/0136-single-number) |
 | [0187-repeated-dna-sequences](https://github.com/saikrishna1235/leetcode/tree/master/0187-repeated-dna-sequences) |
 | [0222-count-complete-tree-nodes](https://github.com/saikrishna1235/leetcode/tree/master/0222-count-complete-tree-nodes) |
+| [1342-number-of-steps-to-reduce-a-number-to-zero](https://github.com/saikrishna1235/leetcode/tree/master/1342-number-of-steps-to-reduce-a-number-to-zero) |
 | [3211-generate-binary-strings-without-adjacent-zeros](https://github.com/saikrishna1235/leetcode/tree/master/3211-generate-binary-strings-without-adjacent-zeros) |
 ## Divide and Conquer
 |  |
