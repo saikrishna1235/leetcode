@@ -749,4 +749,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/saikrishna1235/leetcode/tree/master/1584-min-cost-to-connect-all-points) |
+## Database
+|  |
+| ------- |
+| [0596-classes-with-at-least-5-students](https://github.com/saikrishna1235/leetcode/tree/master/0596-classes-with-at-least-5-students) |
 <!---LeetCode Topics End-->
